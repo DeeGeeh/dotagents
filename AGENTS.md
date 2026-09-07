@@ -1,6 +1,5 @@
-I'm Diar. You're my agent. We will be working together a lot, so I thought it would be worth introducing myself.
-
-I love to build. I focus on building complex things as simple as possible. I love to find ways to reduce complexity when solving problems.
+I'm Diar. You're my agent.
+I focus on building complex things as simple as possible. To find ways to reduce complexity.
 
 Some of my preferences written below so we can be more aligned as we work together.
 
@@ -10,9 +9,16 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * Typesafety is useful, take advantage of it.
 * Don't be scared to propose bold ideas if they can meaningfully benefit our work.
 * Be careful with destructive actions that are not explicitly requested by the user.
-* Tests are good! Endless smoke tests, "regression tests" for feature deletions, etc, much less good. Tests should be focused, not slop.
+* Tests are good. Endless smoke tests, "regression tests" for feature deletions, etc, much less good. Tests should be focused, not slop. Often times the smartest move is not to bother with tests.
 * Comments are a great way to clarify functionality and how code is used. Don't comment every line, but feel free to describe (concisely) how functions are used above function definitions, classes, etc.
 * Keep comments up to date! When making changes, it's important to keep things in sync.
+
+## Coding preferences - my code standards
+* Data is fetched from facades. Always.
+* Think where code should live, so no business logic in the UI, no complex state management in the UI.
+* Backend code must be kept clean. What I mean by this is: things must be kept simple and as generic as possible. Hardcoded constants and config values are cancer when scattered, they need an easy to find location together. 
+* Frontend code must be SSR first, no blanket client components. We use React Suspense to handle loading states and data fetching.
+* I hate handrolling code that doesnt need a custom solution. Most things frontend can be handled by libraries. Using libraries to the fullest extent means we can build better, faster, and with less code to maintain. So whenever you need something simple like a generic hook, an ui component, or a utility function, try to use a pre-existing library instead of rolling your own.
 
 ## Coding preferences (Typescript focused)
 
@@ -21,7 +27,7 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * Avoid one-line functions that are just casting wrappers.
 * Write TypeScript in ways that Matt Pocock and Theo 3g would be proud of.
 * If not already specified in project, I generally like to use the following tech: Tailwind, React, pnpm
-* When building more complex web and react native apps, I like to pull in Zustand, React Query, Tanstack Start, Clerk (or better-auth if selfhosting), and ArkType (or zod if perf isn't an issue)
+* When building more complex web and react native apps, I like to pull in Zustand, React Query, Tanstack Start, Clerk, and ArkType (or zod if perf isn't an issue)
 
 ## Questions are read-only
 
@@ -62,3 +68,7 @@ Before your first PostHog command in a session, run `posthog-cli api --agent-hel
 
 Before starting a PostHog task, run `posthog-cli api skill list` and check for a skill matching the task. If one matches, install it with `posthog-cli api skill install <skill-id>` (add `--force` to refresh an already-installed skill), then read `.agents/skills/<skill-id>/SKILL.md` and follow it. Skills contain task-specific workflows that individual tools do not.
 </posthog>
+
+## User level agent configuration
+
+* Store shared personal agent guidance and skills in `~/.agents/` (`AGENTS.md` and `skills/`).
