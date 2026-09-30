@@ -57,7 +57,7 @@ Only read transcripts for the active workspace. Never sweep every project. That 
 
 ## Wake loops
 
-Claude Code uses the `/loop` skill for intervals and `Monitor` for events. Codex uses `/goal` to run until a predicate holds and the `/loop` skill for intervals. Where a playbook says `/loop`, pick the one that fits.
+Use the harness's native loops. Claude Code uses its built-in `/loop` for intervals and `Monitor` for events. Codex uses `/goal` to run until a predicate holds, and its `sleep` tool or a `wait_agent` timeout between checks. Where a playbook says `/loop`, pick the one that fits.
 
 ## Skills
 
