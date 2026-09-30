@@ -42,8 +42,7 @@ Some of my preferences written below so we can be more aligned as we work togeth
 ## Visual and design work
 
 * Do not edit real components first. For any non-trivial UI, layout, or copy change, build several distinct static mocks, publish them with the `html-communication` skill, report the URL, and stop. Wait for a pick before implementing.
-* Standing constraints: dark mode, true black (#000) background,
-  prefer dark mode with pure white text, get rid of the grays
+* Standing constraints: pure colors, never grays. Follow the project's theme.
 * Avoid continuously repainting CSS animations (pulse, shimmer, blur, spinners); they peg the GPU on high-refresh displays.
 
 ## Blast radius
