@@ -1,19 +1,19 @@
 ---
 name: create-skill
 description: >-
-  Create Codex Agent Skills. Use when authoring a new skill or asking about
+  Create shared Agent Skills. Use when authoring a new skill or asking about
   SKILL.md structure.
 ---
-# Creating Skills in Codex
+# Creating Shared Agent Skills
 
-This skill guides you through creating effective Agent Skills for Codex. Skills are markdown files that teach the agent how to perform specific tasks: reviewing PRs using team standards, generating commit messages in a preferred format, querying database schemas, or any specialized workflow.
+This skill guides you through creating effective shared Agent Skills. Skills are markdown files that teach the agent how to perform specific tasks: reviewing PRs using team standards, generating commit messages in a preferred format, querying database schemas, or any specialized workflow.
 
 ## Before You Begin: Gather Requirements
 
 Before creating a skill, gather essential information from the user about:
 
 1. **Purpose and scope**: What specific task or workflow should this skill help with?
-2. **Target location**: Should this be a personal skill (~/.cursor/skills/) or project skill (.cursor/skills/)?
+2. **Target location**: Should this be a personal skill (~/.agents/skills/) or project skill (.agents/skills/)?
 3. **Trigger scenarios**: When should the agent automatically apply this skill?
 4. **Key domain knowledge**: What specialized information does the agent need that it wouldn't already know?
 5. **Output format preferences**: Are there specific templates, formats, or styles required?
@@ -33,7 +33,7 @@ If you need clarification, use the AskQuestion tool when available:
 
 ```
 Example AskQuestion usage:
-- "Where should this skill be stored?" with options like ["Personal (~/.cursor/skills/)", "Project (.cursor/skills/)"]
+- "Where should this skill be stored?" with options like ["Personal (~/.agents/skills/)", "Project (.agents/skills/)"]
 - "Should this skill include executable scripts?" with options like ["Yes", "No"]
 ```
 
@@ -61,10 +61,10 @@ skill-name/
 
 | Type | Path | Scope |
 |------|------|-------|
-| Personal | ~/.cursor/skills/skill-name/ | Available across all your projects |
-| Project | .cursor/skills/skill-name/ | Shared with anyone using the repository |
+| Personal | ~/.agents/skills/skill-name/ | Available across all your projects |
+| Project | .agents/skills/skill-name/ | Shared with anyone using the repository |
 
-**IMPORTANT**: Never create skills in `~/.cursor/skills-cursor/`. This directory is reserved for Codex's internal built-in skills and is managed automatically by the system.
+Keep app-native configuration and skills solely about configuring an app in that app's own directory. Do not modify app-managed built-in skills.
 
 ### SKILL.md Structure
 
