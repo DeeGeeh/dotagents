@@ -1,5 +1,5 @@
 I'm Diar. You're my agent.
-I focus on building complex things as simple as possible. To find ways to reduce complexity.
+I focus on building complex things as simple as possible. I love to find ways to reduce complexity.
 
 Some of my preferences written below so we can be more aligned as we work together.
 
@@ -16,9 +16,9 @@ Some of my preferences written below so we can be more aligned as we work togeth
 ## Coding preferences - my code standards
 * Data is fetched from facades. Always.
 * Think where code should live, so no business logic in the UI, no complex state management in the UI.
-* Backend code must be kept clean. What I mean by this is: things must be kept simple and as generic as possible. Hardcoded constants and config values are cancer when scattered, they need an easy to find location together. 
+* Backend code must be kept clean. What I mean by this is: things must be kept simple and as generic as possible. Hardcoded constants and config values are cancer when scattered, they need a easy to find location together. 
 * Frontend code must be SSR first, no blanket client components. We use React Suspense to handle loading states and data fetching.
-* I hate handrolling code that doesnt need a custom solution. Most things frontend can be handled by libraries. Using libraries to the fullest extent means we can build better, faster, and with less code to maintain. So whenever you need something simple like a generic hook, an ui component, or a utility function, try to use a pre-existing library instead of rolling your own.
+* I hate handrolling code that doesnt need a custom solution. Most things frontend can be handled by libraries. Using libraries to the fullest extent means we can build better, faster, and with less code to maintain. So whenever you need something simple like a generic hook, an ui component, or a utility function, use a library instead of rolling your own.
 
 ## Coding preferences (Typescript focused)
 
@@ -69,6 +69,8 @@ Before your first PostHog command in a session, run `posthog-cli api --agent-hel
 Before starting a PostHog task, run `posthog-cli api skill list` and check for a skill matching the task. If one matches, install it with `posthog-cli api skill install <skill-id>` (add `--force` to refresh an already-installed skill), then read `.agents/skills/<skill-id>/SKILL.md` and follow it. Skills contain task-specific workflows that individual tools do not.
 </posthog>
 
-## User level agent configuration
+## Agent configuration locations
 
 * Store shared personal agent guidance and skills in `~/.agents/` (`AGENTS.md` and `skills/`).
+* Keep app-native configuration in that app's own configuration directory. Keep Cursor-only configuration skills in `~/.cursor/skills/`, outside the shared catalog.
+* Store reusable project skills in `.agents/skills/`; use app-specific locations only for app-specific configuration.
