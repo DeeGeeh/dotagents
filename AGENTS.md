@@ -73,3 +73,9 @@ Before starting a PostHog task, run `posthog-cli api skill list` and check for a
 * Store shared personal agent guidance and skills in `~/.agents/` (`AGENTS.md` and `skills/`).
 * Keep app-native configuration in that app's own configuration directory. Keep Cursor-only configuration skills in `~/.cursor/skills/`, outside the shared catalog.
 * Store reusable project skills in `.agents/skills/`; use app-specific locations only for app-specific configuration.
+
+## Agent storage
+
+* Use T3-managed worktrees for T3 threads. Put additional manual worktrees in `~/projects/agent-worktrees/<repo>/<task>`.
+* Put large temporary checkouts, build output, and downloaded datasets in `~/projects/agent-scratch/`; reserve `/tmp` for small transient files.
+* Retire completed manual worktrees with `git worktree remove` after checking active processes, uncommitted and ignored files, and preserving any needed commits.

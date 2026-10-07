@@ -5,9 +5,13 @@ description: Monitor a pull request through review and CI. Use when the user ask
 
 # Babysit PR
 
-All the repos we work in have various AI review bots. They're helpful, even if they are not always right.
+Use native PR monitoring when the harness provides it. Otherwise execute the bundled watcher with authenticated `gh` and Python 3:
 
-If your harness offers tools to monitor a PR, use them so you can respond when comments arrive. Otherwise, poll the PR for new comments and checks.
+```sh
+python3 ~/.agents/skills/babysit-pr/scripts/watch.py PR_URL --state SESSION_DIR/pr-N.json
+```
+
+Choose a checkpoint path unique to this session and PR; reuse it after handling each event. The first run returns a snapshot. Later runs wait silently for changed checks, feedback, head/base commits, or PR state. Await process completion using the harness's background notification or blocking wait; do not generate polling loops or repeatedly inspect empty output. Exit 0 means an event to inspect, 1 means monitoring failed, and 124 means the wait expired. Resume the same command as needed. Notifications, missing checks, errors, and timeouts never prove readiness. Read linked feedback and verify it against the latest head before acting.
 
 Only act on checks and comments newer than the latest push. Verify every bot finding against the source before changing code. Fix real findings and CI failures, distinguish repository failures from infrastructure flakes, and reply with a written reason when dismissing false positives.
 
