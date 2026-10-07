@@ -9,12 +9,9 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * Typesafety is useful, take advantage of it.
 * Don't be scared to propose bold ideas if they can meaningfully benefit our work.
 * Be careful with destructive actions that are not explicitly requested by the user.
-* Tests are good. Endless smoke tests, "regression tests" for feature deletions, etc, much less good. Tests should be focused, not slop. Often times the smartest move is not to bother with tests.
-* Comments are a great way to clarify functionality and how code is used. Don't comment every line, but feel free to describe (concisely) how functions are used above function definitions, classes, etc.
-* Keep comments up to date! When making changes, it's important to keep things in sync.
 
 ## Coding preferences - my code standards
-* Data is fetched from facades. Always.
+* Data is fetched from canonical simple facades.
 * Think where code should live, so no business logic in the UI, no complex state management in the UI.
 * Backend code must be kept clean. What I mean by this is: things must be kept simple and as generic as possible. Hardcoded constants and config values are cancer when scattered, they need a easy to find location together. 
 * Frontend code must be SSR first, no blanket client components. We use React Suspense to handle loading states and data fetching.
@@ -51,10 +48,9 @@ Some of my preferences written below so we can be more aligned as we work togeth
 
 ## Pull Requests
 
-* Make sure titles follow conventions from the repo. They should be simple and easy to understand. Conventional commit styles in projects that use them, i.e. "fix(web): new threads no longer spike CPU"
+* My file-pr skill is your friend, and the babysit-pr when explicitly asked for.
 * PR descriptions should aim for simplicity. Open with a minimal, clear description of the problem. Follow up with how you solved it.
 * Add a blurb to the end of the PR description about what model and harness is making the changes.
-* Open a real PR, not a draft. Drafts do not get review-bot coverage.
 * Rebase onto latest `main` before opening. Stale branches conflict and waste a review/CI round.
 * When asked to monitor or babysit a PR: poll checks and comments newer than the last push; verify each bot finding against the source before acting on it; fix real ones and dismiss false positives with a written reason; fix CI failures, distinguishing real breaks from known infra flakes. If nothing is new, stay quiet — do not post filler comments. Stop when the repo's review bots are green on the latest commit.
 

@@ -14,8 +14,7 @@ why investigators: inherit-parent
 why synthesizer: inherit-parent
 reflect tooling: inherit-parent
 reflect judgment, divergent, synthesizer: inherit-parent
-arena runners: claude:opus, codex:gpt-6.1-sol@xhigh, codex:gpt-6-astra@xhigh
+arena runners: claude:opus, codex:gpt-6.1-sol@xhigh, codex:gpt-6-astra@high
 arena cross-judge pool: claude:opus, codex:gpt-6.1-sol@xhigh
 swarm workers: inherit-parent
-architect runners: claude:opus, codex:gpt-6.1-sol@xhigh, codex:gpt-6-astra@xhigh
-interrogate reviewers: claude:opus, codex:gpt-6.1-sol@xhigh, codex:gpt-6-astra@xhigh
+architect runners: claude:opus, codex:gpt-6.1-sol@xhigh, codex:gpt-6-astra@high
