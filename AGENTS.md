@@ -52,7 +52,6 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * PR descriptions should aim for simplicity. Open with a minimal, clear description of the problem. Follow up with how you solved it.
 * Add a blurb to the end of the PR description about what model and harness is making the changes.
 * Rebase onto latest `main` before opening. Stale branches conflict and waste a review/CI round.
-* When asked to monitor or babysit a PR: poll checks and comments newer than the last push; verify each bot finding against the source before acting on it; fix real ones and dismiss false positives with a written reason; fix CI failures, distinguishing real breaks from known infra flakes. If nothing is new, stay quiet — do not post filler comments. Stop when the repo's review bots are green on the latest commit.
 
 <posthog>
 ## PostHog
