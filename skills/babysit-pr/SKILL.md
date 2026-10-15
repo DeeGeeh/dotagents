@@ -28,6 +28,6 @@ Format comments left on Diar's behalf as:
 
 Screenshots and videos help as well. Attach them with whatever the harness already supports; there is no `file-upload` skill.
 
-Do not let review feedback expand the PR beyond the user's original goal. Address real shortcomings, but avoid scope creep.
+Do not let review feedback expand the PR beyond the user's original goal. Address real shortcomings, but avoid scope creep at all costs and don't be scared to push back.
 
 If nothing has changed, stay quiet rather than posting filler comments. Stop when the review bots and required checks are green on the latest commit. Merge only when the user explicitly requested it; otherwise report that the PR is ready.
