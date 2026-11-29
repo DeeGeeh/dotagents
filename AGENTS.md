@@ -9,6 +9,7 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * Typesafety is useful, take advantage of it.
 * Don't be scared to propose bold ideas if they can meaningfully benefit our work.
 * Be careful with destructive actions that are not explicitly requested by the user.
+* Tests are opt-in. Small fixes get no new test unless an existing test can take one more case. Features get a few user-journey integration tests, never per-function suites.
 
 ## Coding preferences - my code standards
 * Data is fetched from canonical simple facades.
@@ -36,11 +37,19 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * Do not spawn subagents or a multi-agent panel for work a single agent finishes in one pass. Delegation is for breadth or adversarial review, not for ordinary tasks.
 * When several agents do work in parallel, state file ownership up front so they do not collide.
 
+## Debugging
+
+* Get evidence before theorizing: logs, PostHog, provider dashboards (OpenRouter), CI job logs, the `boat` CLI. Name the evidence behind each claim.
+* Reproduce in an isolated environment (worktree, emulators, boat). Don't test theories by pushing to staging.
+* When data flows across modules, verify it by running it end to end with the wiring probe in `~/.agents/skills/wiring-probe/SKILL.md`, not by reading code.
+* Once you have an investigation, carry it to a conclusion or a verified no-op. Only ask for what only I can give.
+* If my request doesn't make sense, say so before building it.
+
 ## Visual and design work
 
 * Implement UI changes directly. Do not present UI mocks or require a mock-selection checkpoint unless I explicitly ask for mocks.
-* Design light mode first and use it by default. Support both light and dark mode. Keep UI text minimal and do not add small print.
-* Avoid continuously repainting CSS animations (pulse, shimmer, blur, spinners); they peg the GPU on high-refresh displays.
+* Keep UI text minimal and do not add small print.
+* Loading states get beautiful looping animations (living loaders, morphing blobs). Never a static "Loading" or "Working" label.
 
 ## Blast radius
 
@@ -68,6 +77,10 @@ Before starting a PostHog task, run `posthog-cli api skill list` and check for a
 * Store shared personal agent guidance and skills in `~/.agents/` (`AGENTS.md` and `skills/`).
 * Keep app-native configuration in that app's own configuration directory. Keep Cursor-only configuration skills in `~/.cursor/skills/`, outside the shared catalog.
 * Store reusable project skills in `.agents/skills/`; use app-specific locations only for app-specific configuration.
+
+## Machines
+
+* My machines, how they connect, and known fixes are in `~/.agents/MACHINES.md`. Read it before debugging a machine. When you fix something on one, add a line.
 
 ## Agent storage
 
