@@ -23,6 +23,8 @@ BAD
 GOOD
 > ✅ My new worktree default was ignored when starting new threads on existing worktrees — super unintuitive. Now your preference is always applied.
 
+For visible changes, attach screenshots or a short recording with `--attach` (also on `gh pr edit`/`gh pr comment`). Reference the local path in the body, like `![after](./after.png)`, and gh swaps in the hosted URL. A non-zero exit can mean some uploads failed after the PR was created.
+
 Open a real PR, not a draft. Drafts do not get review-bot coverage.
 
 If the user also asked to babysit, continue with the `babysit-pr` skill.
