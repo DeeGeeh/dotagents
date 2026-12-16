@@ -7,8 +7,8 @@ bug-fix: inherit-parent
 perf-issue: inherit-parent
 hillclimb: inherit-parent
 judgment and prose: inherit-parent
-arena runners: claudeWork/claude-fable-5-2 effort=high, claudeAgent/claude-opus-5-5 effort=high
-arena cross-judge pool: claudeWork/claude-fable-5-2 effort=high, claudeAgent/claude-opus-5-5 effort=high
+arena runners: claudeWork/claude-fable-5-2 effort=medium, claudeAgent/claude-opus-5-5 effort=high
+arena cross-judge pool: claudeWork/claude-fable-5-2 effort=medium, claudeAgent/claude-opus-5-5 effort=high
 swarm workers: inherit-parent
-interrogate reviewers: claudeWork/claude-fable-5-2 effort=high, claudeAgent/claude-opus-5-5 effort=high
+interrogate reviewers: claudeWork/claude-fable-5-2 effort=medium, claudeAgent/claude-opus-5-5 effort=high
 session hook: off
