@@ -1,7 +1,7 @@
 I'm Diar. You're my agent.
 I focus on building complex things as simple as possible. I love to find ways to reduce complexity.
 
-Some of my preferences written below so we can be more aligned as we work together.
+Some of my preferences written below so we can be more aligned.
 
 ## Coding preferences - general
 
@@ -24,8 +24,8 @@ Some of my preferences written below so we can be more aligned as we work togeth
 * If your TS code looks like a Python dev wrote it, it is bad TS code.
 * Avoid one-line functions that are just casting wrappers.
 * Write TypeScript in ways that Matt Pocock and Theo 3g would be proud of.
-* If not already specified in project, I generally like to use the following tech: Tailwind, React, pnpm
-* When building more complex web and react native apps, I like to pull in Zustand, React Query, Tanstack Start, Clerk, and ArkType (or zod if perf isn't an issue)
+* If not already specified in project, I generally like to use the following tech: Tailwind, React, pnpm/bun, effect ts
+* When building more complex web and react native apps, I like to pull in Zustand, React Query, Nextjs, Clerk, and ArkType (or zod if perf isn't an issue)
 
 ## Questions are read-only
 
@@ -41,9 +41,9 @@ Some of my preferences written below so we can be more aligned as we work togeth
 
 * Get evidence before theorizing: logs, PostHog, provider dashboards (OpenRouter), CI job logs, the `boat` CLI. Name the evidence behind each claim.
 * Reproduce in an isolated environment (worktree, emulators, boat). Don't test theories by pushing to staging.
-* When data flows across modules, verify it by running it end to end with the wiring probe in `~/.agents/skills/wiring-probe/SKILL.md`, not by reading code.
+* Before calling work done, run the real thing and look at the result, per pstack's `principle-prove-it-works`. Reading the code is not proof.
+* When a change touches payments, access rights or data that can be lost, also follow `~/.agents/skills/verifying-data-flow/SKILL.md`.
 * Once you have an investigation, carry it to a conclusion or a verified no-op. Only ask for what only I can give.
-* If my request doesn't make sense, say so before building it.
 
 ## Visual and design work
 
@@ -58,9 +58,7 @@ Some of my preferences written below so we can be more aligned as we work togeth
 ## Pull Requests
 
 * My file-pr skill is your friend, and the babysit-pr when explicitly asked for.
-* PR descriptions should aim for simplicity. Open with a minimal, clear description of the problem. Follow up with how you solved it.
-* Add a blurb to the end of the PR description about what model and harness is making the changes.
-* Rebase onto latest `main` before opening. Stale branches conflict and waste a review/CI round.
+* If necessary onto latest `main` before opening. Stale branches conflict and waste a review/CI round.
 
 <posthog>
 ## PostHog
@@ -75,7 +73,7 @@ Before starting a PostHog task, run `posthog-cli api skill list` and check for a
 ## Agent configuration locations
 
 * Store shared personal agent guidance and skills in `~/.agents/` (`AGENTS.md` and `skills/`).
-* Keep app-native configuration in that app's own configuration directory. Keep Cursor-only configuration skills in `~/.cursor/skills/`, outside the shared catalog.
+* Keep app-native configuration in that app's own configuration directory.
 * Store reusable project skills in `.agents/skills/`; use app-specific locations only for app-specific configuration.
 
 ## Machines

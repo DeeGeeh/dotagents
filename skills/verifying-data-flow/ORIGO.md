@@ -20,12 +20,9 @@ Ports 8080 (firestore) / 9099 (auth) / 9199 (storage) / 4000 (UI). `firebase.jso
 
 ```
 pnpm exec tsx --tsconfig tsconfig.scripts.json scripts/seed-e2e-authed.ts
-USE_FIREBASE_EMULATOR=true pnpm exec tsx scripts/concept-bank/seed-concept-bank.ts
 ```
 
-The first gives a teacher (`e2e-teacher-uid`, `e2e-teacher@example.com` / `e2e-password-123`), a classroom, a browsable topic with published tasks, and a ready lesson — the constants live in `e2e-playwright/fixtures.ts`. The second writes 1051 concepts. Seed the bank **first** if anything hydrates concepts, or the topic seed logs "Missing concept IDs".
-
-The seeded bank carries `content.fi` only (`LANGS = ["fi"]` in the seed script), so an English-prose path looks emptier locally than in production.
+It gives a teacher (`e2e-teacher-uid`, `e2e-teacher@example.com` / `e2e-password-123`), a classroom, a browsable topic with published tasks, and a ready lesson. The constants live in `e2e-playwright/fixtures.ts`.
 
 ## Running server-only modules from a script
 
@@ -65,7 +62,7 @@ Sign in with `firebase/auth` against the auth emulator, then:
 
 ## Fixtures worth reusing
 
-`features/teacher/lessons/extraction/__tests__/fixtures/` holds a digital PDF, a scanned PDF, and a photo — real files for the real unpackers.
+`features/document-extraction/__tests__/fixtures/` holds a digital PDF, a scanned PDF, and a photo — real files for the real unpackers.
 
 ## Tests as a baseline
 
@@ -73,4 +70,4 @@ Sign in with `firebase/auth` against the auth emulator, then:
 pnpm exec vitest run features/<area>
 ```
 
-Run the feature's own suite once so the report can say the code passes its own contracts before you report anything beyond them.
+Run only the feature's own suite (the whole web suite runs past 10 minutes), once, so the report can say the code passes its own contracts before you report anything beyond them.
