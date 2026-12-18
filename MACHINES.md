@@ -4,7 +4,7 @@ All on my Tailscale tailnet. Use hostnames, not raw IPs.
 
 * `diar-work`: laptop, daily driver. Pop!_OS 24.04 with COSMIC, user `diar`. Runs the T3 desktop app and t3boat.
 * `diar-home`: always-on home box. `ssh diar-home` (user `dee`). Anything that must stay up runs here.
-* `diar-boat`: t3boat machine (large, Origo). It sleeps and wakes on its own; manage it through t3boat, not `boat`. T3 Code's preview reaches its localhost directly. Phone access via T3 Connect (account is at its 3-host cap). The name other devices see comes from `PRETTY_HOSTNAME` in `/etc/machine-info`.
+* Boats are disposable: create one through t3boat for a task and delete it after. There is no persistent boat.
 * `diar-home` runs OpenSEO (Docker Compose in `~/projects/open-seo`, `COMPOSE_FILE=deploy/standalone/compose.yaml`) at https://diar-home.tail9e83ae.ts.net:8453 via `tailscale serve`, tailnet only. MCP at `/mcp`.
 
 Home's port 3000 is at `127.0.0.1:13000` via `systemctl --user start diar-home-tunnel`.
@@ -22,7 +22,7 @@ Home's port 3000 is at `127.0.0.1:13000` via `systemctl --user start diar-home-t
 * t3boat shows a machine as "Deleted on Boat": `boat list --all`, `boat resume <id>` if only stopped, then restart t3boat.
 * T3 on a boat crash-loops with "database disk image is malformed": stop `t3code.service`, back up `~/.t3/userdata/statev2.sqlite*`, rebuild with `sqlite3 statev2.sqlite .dump` (change the final ROLLBACK to COMMIT) into a new file, swap it in, restart the service.
 * Origo pre-push fails on a boat with `bun check` "Script not found": the box has Bun 1.3.14, the repo pins 1.4.3 (`.bun-version`). Put a 1.4.3 binary on `PATH` for the push.
-* Boat machine in `state: error` with "timeout waiting for lazyfs mount": the VM boots on the bare base image (no `~/.t3`) while lazyfs replays the snapshot chain one generation at a time (`sudo tail /var/lib/ascii-lazy/daemon.out`, `fold.commit.genN`). A long chain takes hours, so `boat recover` returns 409 and only Boat can compact the chain. Report it with `boat feedback` and work on the other boat meanwhile. diar-boat hit this on 2026-12-11 (2689-generation chain).
+* Boat machine in `state: error` with "timeout waiting for lazyfs mount": the VM boots on the bare base image (no `~/.t3`) while lazyfs replays the snapshot chain one generation at a time (`sudo tail /var/lib/ascii-lazy/daemon.out`, `fold.commit.genN`). A long chain takes hours, so `boat recover` returns 409 and only Boat can compact the chain. Report it with `boat feedback`, then delete it and make a fresh boat.
 * Boat sleeps a machine mid-run even with an SSH session open: set t3boat `keep_awake` for long benchmarks or builds.
 * Sherpa: the web app is on Vercel (`legit-ai/legit-sherpa`, https://legit-sherpa.vercel.app), the agents on diar-home (`sherpa.service`, user unit, starts at boot, port 4700 localhost only), the database on Supabase (`sherpa`, Stockholm). The old local Postgres on diar-home (port 5435) is unused since 2026-12-17 and kept as a backup. Keep `vercel` there at 62.2.0 (`npm i -g vercel@62.2.0`): 69.x changed the `vercel logs --json` format and Sherpa can't read it.
 
