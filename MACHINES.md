@@ -23,6 +23,7 @@ Home's port 3000 is at `127.0.0.1:13000` via `systemctl --user start diar-home-t
 * Origo pre-push fails on a boat with `bun check` "Script not found": the box has Bun 1.3.14, the repo pins 1.4.3 (`.bun-version`). Put a 1.4.3 binary on `PATH` for the push.
 * Boat machine in `state: error` with "timeout waiting for lazyfs mount": the VM boots on the bare base image (no `~/.t3`) while lazyfs replays the snapshot chain one generation at a time (`sudo tail /var/lib/ascii-lazy/daemon.out`, `fold.commit.genN`). A long chain takes hours, so `boat recover` returns 409 and only Boat can compact the chain. Report it with `boat feedback` and work on the other boat meanwhile. diar-boat hit this on 2026-12-11 (2689-generation chain).
 * Boat sleeps a machine mid-run even with an SSH session open: set t3boat `keep_awake` for long benchmarks or builds.
+* Sherpa: the web app is on Vercel (`legit-ai/legit-sherpa`, https://legit-sherpa.vercel.app), the agents on diar-home (`sherpa.service`, user unit, starts at boot, port 4700 localhost only), the database on Supabase (`sherpa`, Stockholm). The old local Postgres on diar-home (port 5435) is unused since 2026-12-17 and kept as a backup. Keep `vercel` there at 62.2.0 (`npm i -g vercel@62.2.0`): 69.x changed the `vercel logs --json` format and Sherpa can't read it.
 
 ## Claude accounts
 
