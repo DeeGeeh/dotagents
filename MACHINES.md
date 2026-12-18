@@ -5,6 +5,7 @@ All on my Tailscale tailnet. Use hostnames, not raw IPs.
 * `diar-work`: laptop, daily driver. Pop!_OS 24.04 with COSMIC, user `diar`. Runs the T3 desktop app and t3boat.
 * `diar-home`: always-on home box. `ssh diar-home` (user `dee`). Anything that must stay up runs here.
 * `diar-boat`: t3boat machine (large, Origo). It sleeps and wakes on its own; manage it through t3boat, not `boat`. T3 Code's preview reaches its localhost directly. Phone access via T3 Connect (account is at its 3-host cap). The name other devices see comes from `PRETTY_HOSTNAME` in `/etc/machine-info`.
+* `diar-home` runs OpenSEO (Docker Compose in `~/projects/open-seo`, `COMPOSE_FILE=deploy/standalone/compose.yaml`) at https://diar-home.tail9e83ae.ts.net:8453 via `tailscale serve`, tailnet only. MCP at `/mcp`.
 
 Home's port 3000 is at `127.0.0.1:13000` via `systemctl --user start diar-home-tunnel`.
 
