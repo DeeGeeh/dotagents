@@ -12,7 +12,6 @@ Some of my preferences written below so we can be more aligned.
 * Tests are opt-in. Small fixes get no new test unless an existing test can take one more case. Features get a few user-journey integration tests, never per-function suites.
 
 ## Coding preferences - my code standards
-* Data is fetched from canonical simple facades.
 * Think where code should live, so no business logic in the UI, no complex state management in the UI.
 * Backend code must be kept clean. What I mean by this is: things must be kept simple and as generic as possible. Hardcoded constants and config values are cancer when scattered, they need a easy to find location together. 
 * Frontend code must be SSR first, no blanket client components. We use React Suspense to handle loading states and data fetching.
@@ -24,13 +23,12 @@ Some of my preferences written below so we can be more aligned.
 * If your TS code looks like a Python dev wrote it, it is bad TS code.
 * Avoid one-line functions that are just casting wrappers.
 * Write TypeScript in ways that Matt Pocock and Theo 3g would be proud of.
-* If not already specified in project, I generally like to use the following tech: Tailwind, React, pnpm/bun, effect ts
-* When building more complex web and react native apps, I like to pull in Zustand, React Query, Nextjs, Clerk, and ArkType (or zod if perf isn't an issue)
+* If not already specified in project, I generally like to use the following tech: Tailwind, React, pnpm/bun, Effect TS
+* When building more complex web and react native apps, I like to pull in Zustand, React Query, Nextjs, Clerk, and ArkType (or zod if perf isn't an issue). Effect TS is a must for me nowadays especially with the lint rules that t3 code has setup for effect. 
 
 ## Questions are read-only
 
 * A question is a request for an answer, not for changes. If the message opens with "how hard would it be", "what are your thoughts", "why does", "should we", "is it possible", "can X do Y", or otherwise asks rather than instructs: answer it, and do not edit files.
-* If the answer is obvious and the change is trivial, still answer first and offer the change. Ask before making it.
 
 ## Match ceremony to the task
 
@@ -43,7 +41,7 @@ Some of my preferences written below so we can be more aligned.
 * Reproduce in an isolated environment (worktree, emulators, boat). Don't test theories by pushing to staging.
 * Before calling work done, run the real thing and look at the result, per pstack's `principle-prove-it-works`. Reading the code is not proof.
 * When a change touches payments, access rights or data that can be lost, also follow `~/.agents/skills/verifying-data-flow/SKILL.md`.
-* Once you have an investigation, carry it to a conclusion or a verified no-op. Only ask for what only I can give.
+* Once you have an investigation, carry it to a conclusion or a verified no-op.
 
 ## Visual and design work
 
@@ -78,10 +76,8 @@ Use the `hog` CLI for all PostHog queries and operations. It replaces `posthog-c
 
 ## Machines
 
-* My machines, how they connect, and known fixes are in `~/.agents/MACHINES.md`. Read it before debugging a machine. When you fix something on one, add a line.
+* My machines, how they connect, and known fixes are in `~/.agents/MACHINES.md`. Read when debugging a machine.
 
 ## Agent storage
 
-* Use T3-managed worktrees for T3 threads. Put additional manual worktrees in `~/projects/agent-worktrees/<repo>/<task>`.
 * Put large temporary checkouts, build output, and downloaded datasets in `~/projects/agent-scratch/`; reserve `/tmp` for small transient files.
-* Retire completed manual worktrees with `git worktree remove` after checking active processes, uncommitted and ignored files, and preserving any needed commits.
