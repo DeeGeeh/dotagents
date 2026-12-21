@@ -26,7 +26,7 @@ Format comments left on Diar's behalf as:
 [actual reply]
 ```
 
-Screenshots and videos help as well. Attach them with whatever the harness already supports; there is no `file-upload` skill.
+Screenshots and videos help as well. Attach them with whatever the harness already supports.
 
 Do not let review feedback expand the PR beyond the user's original goal. Address real shortcomings, but avoid scope creep at all costs and don't be scared to push back.
 

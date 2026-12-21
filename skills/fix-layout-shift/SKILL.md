@@ -164,7 +164,7 @@ Close with the before/after CLS per page and where the videos are.
 
 | Invocation | Behavior |
 | --- | --- |
-| *(no target)* / `my app` | Full workflow over every route and main flow |
+| a request with no target / `my app` | Full workflow over every route and main flow |
 | `<route or component>` | Same workflow, scoped to that page or every page that uses the component |
 | `audit only` | Phases 1–4 and the report, no fixes; the user picks what to fix |
 | `fix all` / `fix 1, 3` | Apply the named fixes from the last report, then Phase 6 |

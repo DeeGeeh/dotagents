@@ -1,6 +1,6 @@
 ---
 name: transitions-dev
-description: Production-ready CSS transitions for web apps, built on a shared motion-token scale. Use when adding a UI transition or micro-interaction (opening and closing surfaces, swapping text or icons, success and error feedback, hover effects, loading and streaming states, list and stack motion), when replacing hardcoded durations and easings with motion tokens, or for the transitions reveal, apply, and refine commands.
+description: Production-ready CSS transitions for web apps, built on a shared motion-token scale. Use when adding a UI transition or micro-interaction (opening and closing surfaces, swapping text or icons, success and error feedback, hover effects, loading and streaming states, list and stack motion), when replacing hardcoded durations and easings with motion tokens, or for the transitions reveal, suggest, apply, and refine commands.
 ---
 
 # Transitions.dev
@@ -82,9 +82,9 @@ The skill exposes four namespaced verbs the agent should recognise in addition t
 
 **Behaviour:** print the thirty-two transitions as a numbered plain-text list — name, one-line summary, and the matching reference filename. Reuse the rows in `## Quick reference` above; do not invent new copy. No project access.
 
-### transitions review — audit the project for fit
+### transitions suggest — find where a transition fits
 
-**Trigger phrases:** `transitions review`, "review my project", "audit my animations", "where would transitions.dev help", "find places to use this skill".
+**Trigger phrases:** `transitions suggest`, "where would transitions.dev help", "find places to use this skill".
 
 **Behaviour:**
 
@@ -103,13 +103,13 @@ The skill exposes four namespaced verbs the agent should recognise in addition t
 
 1. Read context: the currently-open file, the element nearest the cursor, surrounding CSS / JSX. If the user named a transition explicitly (e.g. `transitions apply menu-dropdown`), use it.
 2. Run the decision rules from `## Decision rules` on that context and pick **one** transition. If two could fit, prefer the lower-overhead one (same tie-breaker the existing rules use).
-3. Surface a one-line proposal: "I'd apply **menu-dropdown** here because the element opens from a trigger and is anchored. Confirm to install?".
-4. On confirmation, follow the existing five-step procedure in `## Output format` verbatim (root block, snippet, hooks, reduced-motion guard, JS orchestration if needed).
+3. Say in one line which transition you picked and why: "Applying **menu-dropdown** here because the element opens from a trigger and is anchored."
+4. Follow the existing five-step procedure in `## Output format` verbatim (root block, snippet, hooks, reduced-motion guard, JS orchestration if needed).
 5. If the agent can't pick a single transition with confidence, fall back to `transitions reveal` and ask the user to choose.
 
 ### transitions refine — replace ad-hoc motion with the motion tokens
 
-**Trigger phrases:** `transitions refine`, "refine my transitions", "scan for ad-hoc transitions", "replace hardcoded durations with motion tokens", "tokenize my animations", "tune the durations / easing", "audit my custom keyframes", "make the timing consistent", "align to the motion tokens".
+**Trigger phrases:** `transitions refine`, "refine my transitions", "scan for ad-hoc transitions", "replace hardcoded durations with motion tokens", "tune the durations / easing", "audit my custom keyframes", "make the timing consistent", "align to the motion tokens".
 
 **Behaviour:**
 

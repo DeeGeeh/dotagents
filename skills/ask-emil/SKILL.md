@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Before stating what a skill does or recommending one, read that skill's SKILL.md: the summaries here are for orientation only. Then recommend **one** skill (or one short sequence) for the user's situation, say why in a sentence, and name the skill they'd reach for next. Don't list the whole map back at them.
 
-A **flow** is a path through the skills. Most UI work travels one **main flow**, from idea to shipped. Some skills are **upkeep** you run on a codebase that already exists, some are **references** that sit underneath everything, and a few stand alone.
+A **flow** is a path through the skills. Most UI work travels one **main flow**, from idea to shipped. Some skills are **upkeep** you run on a codebase that already exists, and some are **references** that sit underneath everything.
 
 ## The main flow: idea → ship
 
@@ -19,8 +19,6 @@ A **flow** is a path through the skills. Most UI work travels one **main flow**,
    - **`/animate`** for one animation on the web: whether to animate at all, then tool, properties, curve, duration, interruption, exit.
    - **`/choreograph`** when several elements move together: staggers, hero entrances, view swaps, an item leaving while siblings close the gap.
    - **`/gestures`** when the user's finger drives it: drag, swipe, sheets, snap points, swipe-to-dismiss.
-   - **`/animate-expo`** for any of the above in React Native or Expo.
-   - **`/ask-sonner`** when the work is toasts with Sonner.
 
 3. **Try to break it.** Before calling it done:
    - **`/break-ui`** feeds it worst-case data (long names, empty lists, huge counts, emoji, non-Latin text) behind a toggle and reports what broke.
@@ -29,8 +27,6 @@ A **flow** is a path through the skills. Most UI work travels one **main flow**,
    - **`/animation-performance`** if anything drops frames.
    - **`/fix-layout-shift`** if anything jumps while the page loads or after a click: late fonts, images, data, banners, buttons that move right before you tap them. It records a before and after video of every fix.
    - **`/interrupt-ui`** if anything opens and closes: it interrupts every animation halfway and fixes the ones that jump, restart, or ignore clicks.
-
-4. **Learn from the session.** **`/learn-taste`** closes the loop. Run it at the end, in the same session, before you clear: it collects every design correction you made (including edits you made yourself) and turns each into a rule with its why, so the next agent doesn't repeat the mistake.
 
 ## Upkeep: a codebase that already exists
 
@@ -49,10 +45,6 @@ Model-invoked skills the others lean on. Reach for them directly when the **know
 - **`/emil-design-eng`**: the core philosophy for UI polish, component interactions, and the invisible details. The fallback when no narrower skill fits.
 - **`/apple-design`**: Apple's principles for interface design and fluid, physical motion, translated for the web.
 - **`/animation-vocabulary`**: when the problem is the **word**. "What's it called when…" turns a vague description into the exact term to prompt with.
-
-## Standalone
-
-- **`/write-swift`**: modern Swift, Swift 6 concurrency, and native iOS code. Off the web flow entirely.
 
 ## Common situations
 
@@ -73,4 +65,3 @@ Model-invoked skills the others lean on. Reach for them directly when the **know
 | "The page jumps while it loads" / "the button moved as I clicked" | `/fix-layout-shift` |
 | "It jumps when I click quickly" | `/interrupt-ui` |
 | "What's that bouncy thing called?" | `/animation-vocabulary` |
-| "Stop making that mistake" | `/learn-taste` |

@@ -119,13 +119,13 @@ The skill exposes two namespaced verbs. Every command starts with `transitions` 
 
 ### transitions polish — apply motion-token refinements
 
-**Trigger phrases:** `transitions polish`, "polish my transitions", "refine the motion", "tune the timing / easing", "apply the motion tokens", "fix the stagger", "tokenize my animations".
+**Trigger phrases:** `transitions polish`, "polish my transitions", "refine the motion", "tune the timing / easing", "apply the motion tokens", "fix the stagger".
 
 **Behaviour:**
 
 1. If the user has not run `transitions review` in this session, run the same scan from **transitions review** first (steps 1–4) to build the change list. If they named a specific file, line, or value, scope the scan to that context.
-2. Surface a short proposal: how many values would change, grouped by file, with one example line. Ask for confirmation before editing.
-3. On confirmation, **apply the token changes** to the source:
+2. Surface a short proposal: how many values would change, grouped by file, with one example line. If the user named a file, line, or value, go on to step 3. Ask for confirmation first when the changes span the whole project.
+3. **Apply the token changes** to the source:
    - Replace hardcoded durations/easings/distances/scales/blur with `var(--…)` references where the project's `_root.css` (this skill's [`_root.css`](./_root.css)) is already imported; otherwise write the token's literal value and note that importing `_root.css` would let future tweaks happen in one place.
    - Keep the file's existing unit/format (`0.25s` vs `250ms`) unless switching to `var(--…)`.
    - Touch only the motion values being polished — no reformatting, no unrelated edits.
@@ -136,7 +136,3 @@ The skill exposes two namespaced verbs. Every command starts with `transitions` 
 ## Relationship to the Refine panel
 
 When this skill is installed in a project, the transitions.dev Refine panel's **Small refinement** tab automatically inlines the compact rules in [`_refine-rules.md`](./_refine-rules.md) into its agent prompt, so per-click suggestions honor these rules with zero extra file reads. `transitions review` mirrors that audit at project scale; `transitions polish` writes the accepted tweaks to source.
-
-## Future expansion
-
-Natural next additions to this skill: performance hygiene (`transition: all`, animating `width`/`top`/`box-shadow` instead of `transform`/`opacity`, `will-change` misuse), missing `prefers-reduced-motion` detection, a cross-project consistency audit (same-purpose transitions using different values), Tailwind/Framer token adapters, and a "motion polish score" report.
