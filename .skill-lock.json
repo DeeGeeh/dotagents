@@ -67,15 +67,6 @@
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "updatedAt": "2026-12-11T20:04:10.942Z"
     },
-    "better-ui": {
-      "installedAt": "2026-09-14T16:08:59.071Z",
-      "skillFolderHash": "710b8e9a1b4086594d24050bbb6768dbc421e9dc",
-      "skillPath": "skills/better-ui/SKILL.md",
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "updatedAt": "2026-09-14T16:08:59.071Z"
-    },
     "break-ui": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "installedAt": "2026-12-11T20:04:10.943Z",
