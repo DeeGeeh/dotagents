@@ -4,7 +4,7 @@ Human-maintained. Agents read this file but never edit it.
 
 My Tailscale tailnet. Use hostnames.
 
-* `diar-work`: laptop, daily driver. PopOS 24.04 COSMIC, user `diar`. Runs the T3 desktop app and t3boat.
+* `diar-work`: laptop, daily driver. PopOS 24.04 COSMIC, user `diar`. Runs the T3 desktop app.
 * `diar-home`: always-on home box. `ssh diar-home` (user `dee`).
 * Boats are disposable: use the `boat` CLI (`boat run --type large --push .` for one-off checks) and delete any you create after. New boats start from the Boat environment `base`, which runs dotagents' `boat-setup.sh`.
 
