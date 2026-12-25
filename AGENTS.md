@@ -45,9 +45,9 @@ Some of my preferences written below so we can be more aligned.
 
 ## Visual and design work
 
-* Implement UI changes directly. Do not present UI mocks or require a mock-selection checkpoint unless I explicitly ask for mocks.
-* Keep UI text minimal and do not add small print.
-* Loading states get beautiful looping animations (living loaders, morphing blobs). Never a static "Loading" or "Working" label.
+* When I ask for UI mocks run the /prototype skill and present them directly on the t3 thread as html.
+* Keep UI text minimal and do not add small print. If your reaching for the smallest font of a theme its mostlikely redundant text.
+* Loading states never get a static "Loading" or "Working" label.
 
 ## Blast radius
 
