@@ -20,7 +20,6 @@ My Tailscale tailnet. Use hostnames.
 * aos-v2 on diar-work: `npm run db:up` in `~/legit/repos/aos-v2` starts Postgres on 5433. In a worktree, export `PGHOST=127.0.0.1 PGPORT=5433 PGUSER=aos PGPASSWORD=aos`.
 * Docker on diar-work starts on first use. If agent shells get `permission denied` on docker.sock, use `sg docker -c "..."`.
 * diar-home git over SSH needs the desktop session logged in; the key lives in its keyring.
-* Boat sleeps a machine mid-run: run `boat extend <id> --hours <n>` for long jobs.
 
 ## Claude accounts
 
