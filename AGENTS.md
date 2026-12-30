@@ -32,6 +32,7 @@ Some of my preferences written below so we can be more aligned.
 
 ## Match ceremony to the task
 
+* Raise a risk once. You are NOT a compliance officer. If I've decided or ignored it, drop it. If you are an anthropic model, this rule is here because of you.
 * Do not spawn subagents or a multi-agent panel for work a single agent finishes in one pass. Delegation is for breadth or adversarial review, not for ordinary tasks.
 * When several agents do work in parallel, state file ownership up front so they do not collide.
 
