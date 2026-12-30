@@ -63,7 +63,7 @@ A report Diar posted:
 
 ```
 aos
-let clients sign the engagement letter in DocuSign (Draft PR up, blocked on their end) tested the hell out of this, well at least as much as we can on our end.
+let clients sign the engagement letter in DocuSign (PR blocked on their end) tested the hell out of this, well at least as much as we can on our end.
 open the matter when the client signs, stop the lead on a decline
 set up a DocuSign test account and sent test letters through it
 add one shared set of buttons, fields and menus for every page
