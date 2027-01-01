@@ -17,55 +17,25 @@
     "zed"
   ],
   "skills": {
-    "animate": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.935Z",
-      "skillFolderHash": "58123d1f1f28c9afbab5c8351ac9fd9468a8da1e",
-      "skillPath": "skills/animate/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.935Z"
-    },
-    "animation-performance": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.938Z",
-      "skillFolderHash": "6de5b0ce04e04734d936c24e83359e2679f6ca36",
-      "skillPath": "skills/animation-performance/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.938Z"
-    },
     "animation-vocabulary": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.939Z",
-      "skillFolderHash": "44c992d3da80abcdf0c268995d40ac71d8bc2e19",
+      "skillFolderHash": "1b823c74ed5948137caa1c0677be40788fbb3de8",
       "skillPath": "skills/animation-vocabulary/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.939Z"
-    },
-    "apple-design": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.940Z",
-      "skillFolderHash": "3faad6abfb3d0d30da1390651bd102f74318de86",
-      "skillPath": "skills/apple-design/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.940Z"
+      "updatedAt": "2027-01-01T19:53:12.775Z"
     },
     "ask-emil": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.942Z",
-      "skillFolderHash": "925efa85fdaea5a1f09de5b877e4ea7b1c294f9c",
+      "skillFolderHash": "00b80f4785915169602940bcbfca1681d1dde9a0",
       "skillPath": "skills/ask-emil/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.942Z"
+      "updatedAt": "2027-01-01T19:53:12.785Z"
     },
     "boat": {
       "installedAt": "2026-12-27T13:30:13.431Z",
@@ -78,14 +48,14 @@
       "wellKnownDigest": "sha256:1297acf826404407ade1bf8c5abb0398d4e450b520d38cb5ecad13d116adf093"
     },
     "break-ui": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.943Z",
-      "skillFolderHash": "d9037f65e48abaac18d29c804be6114b85470fd6",
+      "skillFolderHash": "cffe8c4e08e602c2dc428b681c2c132db8972a8d",
       "skillPath": "skills/break-ui/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.943Z"
+      "updatedAt": "2027-01-01T19:53:12.793Z"
     },
     "building-components": {
       "installedAt": "2026-11-16T17:20:18.812Z",
@@ -97,34 +67,24 @@
       "updatedAt": "2026-11-16T17:20:18.812Z"
     },
     "choreograph": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.944Z",
-      "skillFolderHash": "5a02a48a294c094ac1439561b7bc3dda58dfd15a",
+      "skillFolderHash": "fd64730d80334290e9a24d083a063f9f628ad877",
       "skillPath": "skills/choreograph/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.944Z"
+      "updatedAt": "2027-01-01T19:53:12.801Z"
     },
     "emil-design-eng": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-09-14T16:09:01.682Z",
-      "skillFolderHash": "d8c8b5f9fba115622ba2d1b840621c3fd6f8cb86",
+      "skillFolderHash": "870fa82ab11d6ba8bd44b3acbc9fa45edcfccbe0",
       "skillPath": "skills/emil-design-eng/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:02.868Z"
-    },
-    "find-animation-opportunities": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.945Z",
-      "skillFolderHash": "33bd807a9a2ff72b588a4137de401d6742ee218f",
-      "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.945Z"
+      "updatedAt": "2027-01-01T19:53:12.811Z"
     },
     "find-skills": {
       "installedAt": "2026-09-20T13:16:53.135Z",
@@ -136,84 +96,54 @@
       "updatedAt": "2026-09-20T13:16:53.135Z"
     },
     "fix-layout-shift": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.946Z",
-      "skillFolderHash": "49078da6d591ef22d53bf1c73030608b63964878",
+      "skillFolderHash": "7d5d39339f546a4e6fe7978bdd3d9a4b62c0bd05",
       "skillPath": "skills/fix-layout-shift/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.946Z"
+      "updatedAt": "2027-01-01T19:53:12.818Z"
     },
     "gestures": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.947Z",
-      "skillFolderHash": "5ba4049881b07f9781e2156ef311637f4b4b6daf",
+      "skillFolderHash": "e50d119fd38fa36c3e403450fc2b5a21046da97d",
       "skillPath": "skills/gestures/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.947Z"
+      "updatedAt": "2027-01-01T19:53:12.825Z"
     },
     "improve-animations": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.948Z",
-      "skillFolderHash": "33e4b4ba96cffa7c647fd040235d08648fb1587b",
+      "skillFolderHash": "188a3fcb0d13ea9ae2544df9335131288282d59f",
       "skillPath": "skills/improve-animations/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.948Z"
-    },
-    "interrupt-ui": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.949Z",
-      "skillFolderHash": "5362263408090c57cc4a148405ab3217c82eba50",
-      "skillPath": "skills/interrupt-ui/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.949Z"
+      "updatedAt": "2027-01-01T19:53:12.832Z"
     },
     "mobile-native": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.950Z",
-      "skillFolderHash": "c22de5b87baa7782568a30551bb6ef3601e92f67",
+      "skillFolderHash": "f5ed7ccb4f71db5580fbfa8f489e2791d48790f8",
       "skillPath": "skills/mobile-native/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.950Z"
+      "updatedAt": "2027-01-01T19:53:12.839Z"
     },
     "prototype": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "installedAt": "2026-12-11T20:04:10.951Z",
-      "skillFolderHash": "442b0183f30c8cf32a686eabefd2d4535d290cca",
+      "skillFolderHash": "d599db27e135ca8181b77f7cea609f6027c00a28",
       "skillPath": "skills/prototype/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.951Z"
-    },
-    "remove-animations": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.953Z",
-      "skillFolderHash": "55ebb040cfc6667880167450fd907503657472ec",
-      "skillPath": "skills/remove-animations/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.953Z"
-    },
-    "review-animations": {
-      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-      "installedAt": "2026-12-11T20:04:10.954Z",
-      "skillFolderHash": "d7b6343f70a033d81be9293adff868a65a99d4ce",
-      "skillPath": "skills/review-animations/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "updatedAt": "2026-12-11T20:04:10.954Z"
+      "updatedAt": "2027-01-01T19:53:12.846Z"
     },
     "typesafe-ai": {
       "installedAt": "2026-09-20T13:16:47.347Z",
@@ -223,6 +153,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/typesafe-ai/skills.git",
       "updatedAt": "2026-11-18T16:59:50.095Z"
+    },
+    "ui-research": {
+      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
+      "installedAt": "2027-01-01T19:56:15.763Z",
+      "skillFolderHash": "5075f4e42a3326773d7c147ac0fb5092351c7f80",
+      "skillPath": "skills/ui-research/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "updatedAt": "2027-01-01T19:56:15.763Z"
     },
     "vercel-composition-patterns": {
       "installedAt": "2026-11-16T17:20:15.337Z",
